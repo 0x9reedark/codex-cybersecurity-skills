@@ -14,24 +14,6 @@ This is written from a CISO perspective: useful for real security programs, stru
 - GRC teams mapping risk, controls, evidence, and compliance
 - Developers adding security review skills to their SDLC
 
-## Recommended Repo Names
-
-Best overall:
-
-```text
-codex-cybersecurity-skills
-```
-
-Other strong options:
-
-- `awesome-codex-cybersecurity-skills`
-- `codex-security-skills-cheatsheet`
-- `cybersecurity-skills-for-codex`
-- `codex-infosec-skill-library`
-- `ciso-codex-security-playbook`
-
-For GitHub discoverability, I recommend `codex-cybersecurity-skills` because it is short, searchable, and broad enough for red, blue, purple, GRC, and information security.
-
 ## Safety Position
 
 These skill ideas are for authorized professional security work. A good cybersecurity skill should make Codex better at scoping, documenting, validating, reporting, and improving security posture.
